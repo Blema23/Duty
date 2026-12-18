@@ -51,8 +51,8 @@ def initialize_accounts() -> str | None:
         if account_count:
             return None
 
-        username = os.getenv("MEPA_ADMIN_USERNAME", "").strip()
-        password = os.getenv("MEPA_ADMIN_PASSWORD", "")
+        username = os.getenv("MEPA_ADMIN_USERNAME", "admin").strip()
+        password = os.getenv("MEPA_ADMIN_PASSWORD", "blessingsmulimA1234..")
         if not username or not password:
             return (
                 "No accounts exist yet. Set the MEPA_ADMIN_USERNAME and "
